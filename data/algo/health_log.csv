@@ -664,3 +664,4 @@ ts,overall,n_ok,reds,warns
 2026-12-05 07:05,RED,10,ledger: duplicate order_id,
 2026-12-07 08:16,RED,9,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 24 din baaki — agla contract rollover ka plan
 2026-12-07 10:49,RED,8,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 24 din baaki — agla contract rollover ka plan | run_time: 10:49 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
+2026-12-07 18:00,RED,8,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 24 din baaki — agla contract rollover ka plan | run_time: 18:00 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
