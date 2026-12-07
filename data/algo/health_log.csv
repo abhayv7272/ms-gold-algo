@@ -671,3 +671,4 @@ ts,overall,n_ok,reds,warns
 2026-12-08 01:34,RED,8,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 23 din baaki — agla contract rollover ka plan | clock: signal bar 2026-12-07 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-08 02:25,RED,8,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 23 din baaki — agla contract rollover ka plan | clock: signal bar 2026-12-07 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-08 03:34,RED,9,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 23 din baaki — agla contract rollover ka plan
+2026-12-08 04:41,RED,9,ledger: duplicate order_id,contract: GOLDPETAL DEC FUT 23 din baaki — agla contract rollover ka plan
