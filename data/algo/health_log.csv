@@ -699,3 +699,4 @@ ts,overall,n_ok,reds,warns
 2026-12-09 06:51,RED,10,ledger: duplicate order_id,
 2026-12-09 07:32,RED,10,ledger: duplicate order_id,
 2026-12-09 08:21,RED,10,ledger: duplicate order_id,
+2026-12-09 09:31,RED,9,ledger: duplicate order_id,run_time: 09:31 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
