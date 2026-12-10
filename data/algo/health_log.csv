@@ -725,3 +725,4 @@ ts,overall,n_ok,reds,warns
 2026-12-11 00:16,RED,9,ledger: duplicate order_id,clock: signal bar 2026-12-10 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-11 01:27,RED,9,ledger: duplicate order_id,clock: signal bar 2026-12-10 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-11 02:41,RED,9,ledger: duplicate order_id,clock: signal bar 2026-12-10 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
+2026-12-11 04:50,RED,10,ledger: duplicate order_id,
