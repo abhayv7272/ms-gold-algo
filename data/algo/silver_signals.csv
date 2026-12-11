@@ -14,3 +14,4 @@ signal_date,system,family,ref_px,target_px,stop_px,tgt_pct,stop_pct,max_hold,ris
 2026-11-23,S-rsi30r5,rsi30r5,138094.0,142237.0,127047.0,3.0,8.0,20,11048.0,signal-only
 2026-12-03,S-gapdn,gapdn,149423.0,155400.0,134481.0,4.0,10.0,20,14942.0,signal-only
 2026-12-08,S-gs_ext_dip,gs_ext_dip,149311.0,153790.0,134380.0,3.0,10.0,20,14931.0,signal-only
+2026-12-11,S-gapdn,gapdn,138903.0,144460.0,125013.0,4.0,10.0,20,13890.0,signal-only
