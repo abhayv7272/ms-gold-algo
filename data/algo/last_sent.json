@@ -1,11 +1,11 @@
 {
- "fp": "e7c3a76305b434b4",
- "at": "2026-12-12 00:25 IST",
+ "fp": "85eb15b7c5fe872a",
+ "at": "2026-12-12 15:31 IST",
  "extra": {
   "sig_date": "2026-12-11",
   "new": 0,
   "exit": 0,
   "applied": 0,
-  "delay": "scheduled 08:30 IST \u00b7 actual 00:25 IST (schedule se pehle \u2014 manual/early run)"
+  "delay": "scheduled 00:30 IST tha \u00b7 actual 15:31 IST (delay +901 min)"
  }
 }
