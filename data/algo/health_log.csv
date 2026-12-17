@@ -828,3 +828,4 @@ ts,overall,n_ok,reds,warns
 2026-12-17 22:47,RED,9,ledger: duplicate order_id,run_time: 22:47 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-17 23:28,RED,9,ledger: duplicate order_id,run_time: 23:28 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-18 00:05,RED,9,ledger: duplicate order_id,clock: signal bar 2026-12-17 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
+2026-12-18 00:42,RED,9,ledger: duplicate order_id,clock: signal bar 2026-12-17 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
