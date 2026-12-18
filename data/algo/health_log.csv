@@ -834,3 +834,4 @@ ts,overall,n_ok,reds,warns
 2026-12-18 02:56,RED,10,ledger: duplicate order_id,
 2026-12-18 04:10,RED,10,ledger: duplicate order_id,
 2026-12-18 06:25,RED,10,ledger: duplicate order_id,
+2026-12-18 08:48,RED,10,ledger: duplicate order_id,
