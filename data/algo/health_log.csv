@@ -870,3 +870,4 @@ ts,overall,n_ok,reds,warns
 2026-12-22 04:11,RED,10,ledger: duplicate order_id,
 2026-12-22 04:42,RED,10,ledger: duplicate order_id,
 2026-12-22 05:14,RED,10,ledger: duplicate order_id,
+2026-12-22 06:42,RED,9,ledger: duplicate order_id,channels: 2 channel configured · telegram check fail (The read operation timed out)
