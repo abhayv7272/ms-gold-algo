@@ -873,3 +873,4 @@ ts,overall,n_ok,reds,warns
 2026-12-22 06:42,RED,9,ledger: duplicate order_id,channels: 2 channel configured · telegram check fail (The read operation timed out)
 2026-12-22 08:19,RED,10,ledger: duplicate order_id,
 2026-12-22 10:25,RED,9,ledger: duplicate order_id,run_time: 10:25 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
+2026-12-22 15:15,RED,9,ledger: duplicate order_id,run_time: 15:15 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
