@@ -875,3 +875,4 @@ ts,overall,n_ok,reds,warns
 2026-12-22 10:25,RED,9,ledger: duplicate order_id,run_time: 10:25 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-22 15:15,RED,9,ledger: duplicate order_id,run_time: 15:15 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-22 16:09,RED,9,ledger: duplicate order_id,run_time: 16:09 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
+2026-12-22 17:22,RED,9,ledger: duplicate order_id,run_time: 17:22 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
