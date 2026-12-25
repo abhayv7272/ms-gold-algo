@@ -944,3 +944,4 @@ ts,overall,n_ok,reds,warns
 2026-12-26 00:55,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-24 (2 din) — weekend/holiday ho sakta hai, confirm karo"
 2026-12-26 01:31,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-24 (2 din) — weekend/holiday ho sakta hai, confirm karo"
 2026-12-26 02:13,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-24 (2 din) — weekend/holiday ho sakta hai, confirm karo"
+2026-12-26 02:58,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-24 (2 din) — weekend/holiday ho sakta hai, confirm karo"
