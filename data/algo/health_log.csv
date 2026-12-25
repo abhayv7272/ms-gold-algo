@@ -928,3 +928,4 @@ ts,overall,n_ok,reds,warns
 2026-12-25 02:54,RED,10,ledger: duplicate order_id,
 2026-12-25 03:37,RED,10,ledger: duplicate order_id,
 2026-12-25 04:51,RED,10,ledger: duplicate order_id,
+2026-12-25 07:05,RED,10,ledger: duplicate order_id,
