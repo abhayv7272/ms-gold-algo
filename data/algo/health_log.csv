@@ -940,3 +940,4 @@ ts,overall,n_ok,reds,warns
 2026-12-25 22:16,RED,9,ledger: duplicate order_id,run_time: 22:16 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-25 22:48,RED,9,ledger: duplicate order_id,run_time: 22:48 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-25 23:23,RED,9,ledger: duplicate order_id,run_time: 23:23 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
+2026-12-26 00:23,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-24 (2 din) — weekend/holiday ho sakta hai, confirm karo"
