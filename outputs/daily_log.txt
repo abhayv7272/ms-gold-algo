@@ -2866,3 +2866,6 @@ health=RED state=DOWN rsi=42.0 sig_bar=2026-12-24 new=0 open=0 applied=[]
 
 ===== 2026-12-28 23:30 IST =====
 health=RED state=DOWN rsi=42.0 sig_bar=2026-12-24 new=0 open=0 applied=[]
+
+===== 2026-12-29 00:52 IST =====
+health=RED state=DOWN rsi=42.0 sig_bar=2026-12-28 new=1 open=0 applied=[]
