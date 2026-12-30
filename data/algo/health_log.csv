@@ -1000,3 +1000,4 @@ ts,overall,n_ok,reds,warns
 2026-12-31 01:16,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,clock: signal bar 2026-12-30 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-31 01:54,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,clock: signal bar 2026-12-30 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-31 02:21,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,clock: signal bar 2026-12-30 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
+2026-12-31 03:01,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
