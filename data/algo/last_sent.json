@@ -1,11 +1,11 @@
 {
- "fp": "0e5bc420501378c4",
- "at": "2026-12-29 07:42 IST",
+ "fp": "192165b4eb80048f",
+ "at": "2026-12-30 05:40 IST",
  "extra": {
-  "sig_date": "2026-12-28",
+  "sig_date": "2026-12-29",
   "new": 0,
   "exit": 0,
   "applied": 0,
-  "delay": "scheduled 00:30 IST tha \u00b7 actual 07:42 IST (delay +432 min)"
+  "delay": "scheduled 00:30 IST tha \u00b7 actual 05:40 IST (delay +310 min)"
  }
 }
