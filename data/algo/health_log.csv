@@ -998,3 +998,4 @@ ts,overall,n_ok,reds,warns
 2026-12-30 23:22,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,run_time: 23:22 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-31 00:09,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,clock: signal bar 2026-12-30 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
 2026-12-31 01:16,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,clock: signal bar 2026-12-30 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
+2026-12-31 01:54,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,clock: signal bar 2026-12-30 provisional (COMEX band nahi hua; 02:45 IST ke baad final)
