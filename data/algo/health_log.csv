@@ -993,3 +993,4 @@ ts,overall,n_ok,reds,warns
 2026-12-30 18:31,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,run_time: 18:31 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-30 20:08,RED,9,ledger: duplicate order_id,run_time: 20:08 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2026-12-30 20:54,RED,9,ledger: duplicate order_id,run_time: 20:54 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
+2026-12-30 21:56,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,run_time: 21:56 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
