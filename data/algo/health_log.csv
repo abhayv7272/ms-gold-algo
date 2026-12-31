@@ -1003,3 +1003,4 @@ ts,overall,n_ok,reds,warns
 2026-12-31 03:01,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
 2026-12-31 03:50,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
 2026-12-31 04:23,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
+2026-12-31 05:51,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
