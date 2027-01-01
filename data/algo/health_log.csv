@@ -1035,3 +1035,4 @@ ts,overall,n_ok,reds,warns
 2027-01-01 23:09,RED,9,ledger: duplicate order_id,run_time: 23:09 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2027-01-01 23:53,RED,9,ledger: duplicate order_id,run_time: 23:53 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
 2027-01-02 00:28,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-31 (2 din) — weekend/holiday ho sakta hai, confirm karo"
+2027-01-02 01:40,RED,9,ledger: duplicate order_id,"data_fetch: last bar 2026-12-31 (2 din) — weekend/holiday ho sakta hai, confirm karo"
