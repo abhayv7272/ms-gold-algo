@@ -1024,3 +1024,4 @@ ts,overall,n_ok,reds,warns
 2027-01-01 04:17,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
 2027-01-01 05:31,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
 2027-01-01 07:29,RED,9,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,
+2027-01-01 10:13,RED,8,data_integrity: hi galat (0.0); lo galat (0.0); open bar ke bahar | ledger: duplicate order_id,run_time: 10:13 IST — MCX khula/band ho sakta hai; order aaj lagane ka aakhri mauka tha
